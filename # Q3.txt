@@ -1,0 +1,10 @@
+# Q3: Marks of 5 subjects - total and average
+marks = []
+for i in range(1, 6):
+    m = float(input(f"Enter marks for subject {i}: "))
+    marks.append(m)
+
+total = sum(marks)
+average = total / 5
+print("Total marks:", total)
+print("Average marks:", average)

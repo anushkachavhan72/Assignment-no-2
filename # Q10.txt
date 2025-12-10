@@ -1,0 +1,8 @@
+# Q10: Square side - perimeter and area
+side = float(input("Enter side of square: "))
+
+perimeter = 4 * side
+area = side * side
+
+print("Perimeter:", perimeter)
+print("Area:", area)

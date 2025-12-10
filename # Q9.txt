@@ -1,0 +1,6 @@
+# Q9: First name and last name - full name
+first = input("Enter your first name: ")
+last = input("Enter your last name: ")
+
+full_name = first + " " + last
+print("Full name:", full_name)

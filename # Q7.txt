@@ -1,0 +1,8 @@
+# Q7: Show number in hexadecimal and binary
+n = int(input("Enter an integer: "))
+
+hex_str = hex(n)   # e.g. '0x1a'
+bin_str = bin(n)   # e.g. '0b11010'
+
+print(f"Hexadecimal: {hex_str}")
+print(f"Binary: {bin_str}")
